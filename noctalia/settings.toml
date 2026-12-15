@@ -1,0 +1,11 @@
+[wallpaper]
+enabled = true
+directory = "/home/sena/Pictures/Wallpaper"
+fill_mode = "crop"
+
+[wallpaper.automation]
+enabled = true
+interval_seconds = 300
+order = "random"
+recursive = false
+pause_on_fullscreen = true

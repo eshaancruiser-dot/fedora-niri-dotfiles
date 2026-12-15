@@ -1,0 +1,117 @@
+
+# ==========================================
+# NOCTALIA - DARK GLASS CONFIGURATION
+# Fedora 45 / Niri
+# ==========================================
+
+# ------------------------------------------
+# THEME
+# ------------------------------------------
+
+[theme]
+mode = "dark"
+shell_mode = "dark"
+source = "builtin"
+builtin = "Tokyo-Night"
+pure_black_dark = true
+sync_color_scheme = true
+
+
+# ------------------------------------------
+# TOP BAR
+# ------------------------------------------
+
+[bar]
+
+order = ["default"]
+
+[bar.default]
+enabled = true
+position = "top"
+
+auto_hide = false
+reserve_space = true
+
+thickness = 30
+background_opacity = 0.45
+compositor_blur = true
+
+capsule = true
+capsule_radius = 20
+
+radius = 20
+
+margin_edge = 12
+margin_ends = 16
+
+padding = 12
+widget_spacing = 8
+
+shadow = true
+
+start = ["launcher", "wallpaper", "workspaces"]
+
+center = ["clock"]
+
+end = [
+    "media",
+    "tray",
+    "notifications",
+    "clipboard",
+    "network",
+    "bluetooth",
+    "volume",
+    "brightness",
+    "battery",
+    "control-center",
+    "session"
+]
+
+
+# ------------------------------------------
+# BOTTOM DOCK
+# ------------------------------------------
+
+[dock]
+enabled = true
+position = "bottom"
+
+icon_size = 48
+
+background_opacity = 0.42
+compositor_blur = true
+
+radius = 18
+shadow = true
+
+magnification = true
+magnification_scale = 1.5
+
+show_running = true
+show_dots = false
+
+auto_hide = false
+reserve_space = true
+
+pinned = [
+    "kitty",
+    "org.gnome.Nautilus",
+    "vivaldi-stable",
+    "code"
+]
+
+# ==========================================
+# REI LOCKSCREEN
+# ==========================================
+
+[lockscreen]
+enabled = true
+lock_before_suspend = true
+fingerprint = true
+blurred_desktop = false
+wallpaper = ""
+blur_intensity = 0.01
+tint_intensity = 0.00
+tint_color = "#C3C6FB"
+transition = ["fade"]
+transition_duration = 1000

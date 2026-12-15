@@ -1,0 +1,11 @@
+app.zen_browser.zen	flathub
+com.github.tchx84.Flatseal	flathub
+com.heroicgameslauncher.hgl	flathub
+com.obsproject.Studio	flathub
+com.stremio.Stremio	flathub
+com.valvesoftware.Steam	flathub
+com.vysp3r.ProtonPlus	flathub
+io.bassi.Amberol	flathub
+md.obsidian.Obsidian	flathub
+org.fedoraproject.MediaWriter	flathub
+org.localsend.localsend_app	flathub

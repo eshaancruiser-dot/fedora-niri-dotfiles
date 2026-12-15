@@ -1,0 +1,33 @@
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*
+*secret*
+
+# Backups and temporary files
+*.backup
+*.backup-*
+*.pre-restore.*
+*.bak
+*.old
+*.tmp
+*.swp
+*~
+
+# Caches and logs
+.cache/
+*.log
+*.journal
+
+# Personal wallpaper collection
+wallpapers/
+Wallpaper/
+Wallpapers/
+
+# Local machine metadata
+.DS_Store
+Thumbs.db
